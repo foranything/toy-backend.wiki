@@ -1,4 +1,4 @@
-aws ec2 서버 생성 (ubuntu 16.04)
+1. aws ec2 서버 생성 (ubuntu 16.04)
 
 2. pem 파일 생성 후 다운로드 
 

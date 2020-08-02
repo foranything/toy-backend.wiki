@@ -7,8 +7,8 @@ Request Method: POST
 Request Header: 
 Request Body: 
 {
-  string: id,
-  string: freindId
+  id: String,
+  freindId: String 
 }
 ```
 

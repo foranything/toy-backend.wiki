@@ -14,9 +14,7 @@ Request Body:
 
 ## Response
 ```YAML
-status: 200
-```
-```YAML
+Status Code: 200
 Response Body:
 {
   token: String
@@ -24,12 +22,11 @@ Response Body:
 ```
 
 ```YAML
-status: 404
-```
-```YAML
+Status Code: 404
 Response Body:
 {
   error: String
 }
 ```
+
 

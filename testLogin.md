@@ -1,4 +1,4 @@
-# API template
+# testLogin
 
 ```YAML
 Request URL: /testLogin

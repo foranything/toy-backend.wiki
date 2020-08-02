@@ -16,3 +16,10 @@
 | 이름| method | Link |
 |---|---|---|
 | Add friend | POST |[/friend](Add-friend)|
+
+
+
+## joinRoom
+| 이름| method | Link |
+|---|---|---|
+| joinRoom | POST |[/joinRoom](joinRoom)|

@@ -2,6 +2,10 @@
 [API-TYPE](API-TYPE)
 
 # API 명세
+## API 그룹
+1. [Auth](#Auth)
+2. [Friends](#Friends)
+
 ## Auth
 | 이름| method | Link |
 |---|---|---|

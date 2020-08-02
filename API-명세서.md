@@ -16,4 +16,4 @@
 ## API friendAdd
 | 이름| method | Link |
 |---|---|---|
-| Add friend | POST |[/friends](friends)|
+| Add friend | POST |[/friends](Add-friends)|

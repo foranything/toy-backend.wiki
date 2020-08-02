@@ -5,9 +5,8 @@
 Request URL: /room
 Request Method: GET
 Request Header: 
-Request Body: 
 {
-  string: id,
+  token: String
 }
 ```
 

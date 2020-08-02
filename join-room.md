@@ -1,5 +1,5 @@
 # join room
-
+## 설명
 ## Request
 ```YAML
 Request URL: /room

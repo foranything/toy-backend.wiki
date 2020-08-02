@@ -21,7 +21,7 @@
 ## join Room
 | 이름| method | Link |
 |---|---|---|
-| join room | POST |[/room](join-room)|
+| join room | GET |[/room](join-room)|
 
 
 ## message

@@ -3,17 +3,17 @@
 
 # API 명세
 ## Auth
-| 이름| Link |
-|---|---|
-| testLogin | [/testLogin](testLogin) |
+| 이름| method | Link |
+|---|---|---|
+| testLogin | POST | [/testLogin](testLogin) |
 
 ## API Group2
-| 이름| Link |
+| 이름| method |Link |
 |---|---|
 | api2 |  |
 
 
 ## API friendAdd
-| 이름| Link |
-|---|---|
-| friendAdd| [/friendAdd](friendAdd)|
+| 이름| method | Link |
+|---|---|---|
+| Add friend | POST |[/friends](friends)|

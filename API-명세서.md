@@ -11,4 +11,4 @@
 ## Friends
 | 이름| method | Link |
 |---|---|---|
-| Add friend | POST |[/friends](Add-friends)|
+| Add friend | POST |[/friend](Add-friend)|

@@ -8,6 +8,9 @@ Request Header:
 {
   token: String
 }
+Request Body:
+{
+}
 ```
 
 ## Response

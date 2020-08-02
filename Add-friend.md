@@ -1,11 +1,14 @@
-# Add friend
+# join room
 
 ## Request
 ```YAML
-Request URL: /friend
-Request Method: POST
+Request URL: /room
+Request Method: GET
 Request Header: 
 Request Body: 
+{
+  id: String,
+}
 ```
 
 ## Response

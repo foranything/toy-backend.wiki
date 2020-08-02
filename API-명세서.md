@@ -2,7 +2,7 @@
 [API-TYPE](API-TYPE)
 
 # API 명세
-## API Group1
+## Auth
 | 이름| Link |
 |---|---|
 | testLogin | [/testLogin](testLogin) |

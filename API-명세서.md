@@ -5,24 +5,18 @@
 ## API 그룹
 1. [Auth](#Auth)
 2. [Friends](#Friends)
+3. [message](#message)
+4. [chat](#chat)
 
 ## Auth
 | 이름| method | Link |
 |---|---|---|
 | testLogin | POST | [/testLogin](testLogin) |
 
-
 ## Friends
 | 이름| method | Link |
 |---|---|---|
 | Add friend | POST |[/friend](Add-friend)|
-
-
-## join Room
-| 이름| method | Link |
-|---|---|---|
-| join room | GET |[/room](join-room)|
-
 
 ## message
 | 이름| method | Link |
@@ -30,8 +24,9 @@
 | message | POST |[/message](message)|
 
 
-
-## create chat
+## chat
 | 이름| method | Link |
 |---|---|---|
 | create chat| POST |[/chat](create-chat)|
+| join room | GET |[/room](join-room)|
+

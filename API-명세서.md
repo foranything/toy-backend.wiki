@@ -19,7 +19,7 @@
 
 
 
-## joinRoom
+## join Room
 | 이름| method | Link |
 |---|---|---|
-| joinRoom | POST |[/joinRoom](joinRoom)|
+| join room | POST |[/room](join-room)|

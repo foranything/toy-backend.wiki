@@ -7,7 +7,7 @@ Request Method: POST
 Request Header: 
 Request Body: 
 {
-  CreateRoom: createRoom,
+  string: freindId
 }
 ```
 

@@ -18,8 +18,13 @@
 | Add friend | POST |[/friend](Add-friend)|
 
 
-
 ## join Room
 | 이름| method | Link |
 |---|---|---|
 | join room | POST |[/room](join-room)|
+
+
+## message
+| 이름| method | Link |
+|---|---|---|
+| message | POST |[/message](message)|

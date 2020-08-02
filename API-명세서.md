@@ -11,3 +11,9 @@
 | 이름| Link |
 |---|---|
 | api2 |  |
+
+
+## API friendAdd
+| 이름| Link |
+|---|---|
+| friendAdd| [/friendAdd](friendAdd)|

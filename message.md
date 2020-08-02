@@ -7,7 +7,9 @@ Request Method: POST
 Request Header: 
 Request Body: 
 {
-  message: String,
+  roomId : int,
+  sender : STring,
+  message: String
 }
 ```
 

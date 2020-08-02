@@ -1,5 +1,5 @@
 # message
-
+## 설명
 ## Request
 ```YAML
 Request URL: /friend

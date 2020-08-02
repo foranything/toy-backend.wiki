@@ -1,13 +1,13 @@
-# join room
+# message
 
 ## Request
 ```YAML
-Request URL: /room
+Request URL: /message
 Request Method: GET
 Request Header: 
 Request Body: 
 {
-  id: String,
+  ChatMessage: message,
 }
 ```
 

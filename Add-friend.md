@@ -1,8 +1,8 @@
-# Add friends
+# Add friend
 
 ## Request
 ```YAML
-Request URL: 
+Request URL: /friend
 Request Method: POST
 Request Header: 
 Request Body: 

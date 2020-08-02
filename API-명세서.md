@@ -7,13 +7,8 @@
 |---|---|---|
 | testLogin | POST | [/testLogin](testLogin) |
 
-## API Group2
-| 이름| method |Link |
-|---|---|
-| api2 |  |
 
-
-## API friendAdd
+## Friends
 | 이름| method | Link |
 |---|---|---|
 | Add friend | POST |[/friends](Add-friends)|

@@ -27,6 +27,6 @@
 ## chat
 | 이름| method | Link |
 |---|---|---|
-| create chat| POST |[/room](create-chat)|
+| create chat| POST |[/room](create-room)|
 | join room | GET |[/room](join-room)|
 

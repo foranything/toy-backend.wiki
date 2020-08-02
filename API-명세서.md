@@ -28,3 +28,10 @@
 | 이름| method | Link |
 |---|---|---|
 | message | POST |[/message](message)|
+
+
+
+## create chat
+| 이름| method | Link |
+|---|---|---|
+| create chat| POST |[/chat](create-chat)|

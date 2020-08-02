@@ -1,8 +1,8 @@
-# create chat
+# create room
 
 ## Request
 ```YAML
-Request URL: /chat
+Request URL: /room
 Request Method: POST
 Request Header: 
 Request Body: 

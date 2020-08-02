@@ -5,7 +5,7 @@
 ## API Group1
 | 이름| Link |
 |---|---|
-| api1 template | [API-template](API-template) |
+| testLogin | [/testLogin](testLogin) |
 
 ## API Group2
 | 이름| Link |

@@ -3,7 +3,7 @@
 ## Request
 ```YAML
 Request URL: /message
-Request Method: GET
+Request Method: POST
 Request Header: 
 Request Body: 
 {

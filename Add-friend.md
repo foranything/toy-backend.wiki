@@ -2,12 +2,13 @@
 
 ## Request
 ```YAML
-Request URL: /message
-Request Method: GET
+Request URL: /friend
+Request Method: POST
 Request Header: 
 Request Body: 
 {
-  ChatMessage: message,
+  string: id,
+  string: freindId
 }
 ```
 

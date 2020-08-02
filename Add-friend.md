@@ -5,9 +5,11 @@
 Request URL: /friend
 Request Method: POST
 Request Header: 
+{
+  token: String
+}
 Request Body: 
 {
-  id: String,
   freindId: String 
 }
 ```
